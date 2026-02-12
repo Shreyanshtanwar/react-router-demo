@@ -1,0 +1,3 @@
+- [x] Import useContext and Phone context in Hook2.jsx
+- [x] Use useContext to consume the Phone value
+- [x] Display the phone number in the component
